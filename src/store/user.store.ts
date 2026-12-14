@@ -13,6 +13,8 @@ interface UserState {
   logout: () => void;
 }
 
+// test new keys
+
 export const useUserStore = create<UserState>()(
   persist(
     (set) => ({
